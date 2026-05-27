@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerdrocess",
+        "uuid": 3129714,
+        "checksum": "6ic84"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
